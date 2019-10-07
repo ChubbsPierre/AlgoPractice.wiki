@@ -1,0 +1,1 @@
+I wanted to revise a couple search and sorting algorithms so I built a couple java classes to do that but it felt weird just building them with no purpose so I decided that I would also measure how long sorting would take each algorithm and compare them to showcase the differences in Big O measurements. 
